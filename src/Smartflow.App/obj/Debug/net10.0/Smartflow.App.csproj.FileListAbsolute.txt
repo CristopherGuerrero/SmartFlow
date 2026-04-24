@@ -1,0 +1,14 @@
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\bin\Debug\net10.0\Smartflow.App.exe
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\bin\Debug\net10.0\Smartflow.App.deps.json
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\bin\Debug\net10.0\Smartflow.App.runtimeconfig.json
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\bin\Debug\net10.0\Smartflow.App.dll
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\bin\Debug\net10.0\Smartflow.App.pdb
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\obj\Debug\net10.0\Smartflow.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\obj\Debug\net10.0\Smartflow.App.AssemblyInfoInputs.cache
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\obj\Debug\net10.0\Smartflow.App.AssemblyInfo.cs
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\obj\Debug\net10.0\Smartflow.App.csproj.CoreCompileInputs.cache
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\obj\Debug\net10.0\Smartflow.App.dll
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\obj\Debug\net10.0\refint\Smartflow.App.dll
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\obj\Debug\net10.0\Smartflow.App.pdb
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\obj\Debug\net10.0\Smartflow.App.genruntimeconfig.cache
+C:\Users\crist\Downloads\Smartflow-main\Smartflow-main\src\Smartflow.App\obj\Debug\net10.0\ref\Smartflow.App.dll

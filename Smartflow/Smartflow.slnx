@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="../src/Program.cs" />
+  </Folder>
+  <Project Path="../src/Smartflow.App/Smartflow.App.csproj" />
+  <Project Path="Smartflow.Tests/Smartflow.Tests.csproj" />
+</Solution>
